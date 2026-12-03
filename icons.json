@@ -1,5 +1,46 @@
 {
   "name": "Icon Library",
   "description": "Author: Mai",
-  "icons": []
+  "icons": [
+    {
+      "name": "樱岛麻衣",
+      "url": "https://raw.githubusercontent.com/Mai486/mai/main/icons/樱岛麻衣.png"
+    },
+    {
+      "name": "星野爱",
+      "url": "https://raw.githubusercontent.com/Mai486/mai/main/icons/星野爱.png"
+    },
+    {
+      "name": "星野爱",
+      "url": "https://raw.githubusercontent.com/Mai486/mai/main/icons/星野爱喝咖啡.png"
+    },
+    {
+      "name": "樱岛麻衣",
+      "url": "https://raw.githubusercontent.com/Mai486/mai/main/icons/樱岛麻衣生气.png"
+    },
+    {
+      "name": "雷姆",
+      "url": "https://raw.githubusercontent.com/Mai486/mai/main/icons/雷姆.png"
+    },
+    {
+      "name": "星野爱",
+      "url": "https://raw.githubusercontent.com/Mai486/mai/main/icons/星野爱抱兔子.png"
+    },
+    {
+      "name": "楪祈",
+      "url": "https://raw.githubusercontent.com/Mai486/mai/main/icons/楪祈.png"
+    },
+    {
+      "name": "爱蜜莉雅",
+      "url": "https://raw.githubusercontent.com/Mai486/mai/main/icons/爱蜜莉雅.png"
+    },
+    {
+      "name": "拉姆",
+      "url": "https://raw.githubusercontent.com/Mai486/mai/main/icons/拉姆.png"
+    },
+    {
+      "name": "薇尔莉特",
+      "url": "https://raw.githubusercontent.com/Mai486/mai/main/icons/薇尔莉特.png"
+    }
+  ]
 }
