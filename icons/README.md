@@ -4,9 +4,11 @@ All icon files go in this folder. The subscription file is `icons.json` in the r
 
 ## Naming rules
 
-- PNG format only. File name: `<CharacterName><Number>.png`, numbering starts at 1, no spaces
-  - Examples: `DanHeng1.png`, `Frieren1.png`, `Frieren2.png`
-- One character can have multiple icons; just keep numbering up
+- PNG format only
+- File name is the character's Chinese name, with NO number suffix: `<CharacterName>.png`
+  - Examples: `樱岛麻衣.png`, `星野爱.png`, `雷姆.png`
+- If the same character has more than one icon, tell them apart with a scene word instead of a number
+  - Examples: `樱岛麻衣生气.png`, `星野爱喝咖啡.png`, `星野爱抱兔子.png`
 
 ## JSON rules
 
@@ -14,12 +16,12 @@ For each new icon, add one entry to `icons` in the root `icons.json`:
 
 ```json
 {
-  "name": "Frieren",
-  "url": "https://raw.githubusercontent.com/Mai486/mai/main/icons/Frieren1.png"
+  "name": "樱岛麻衣",
+  "url": "https://raw.githubusercontent.com/Mai486/mai/main/icons/樱岛麻衣.png"
 }
 ```
 
-- `name` is the character name only, without the number (multiple icons of the same character share the same name)
+- `name` is the character's Chinese name only, without any suffix (multiple icons of the same character share the same name)
 - `url` is the raw GitHub link of the file, always in this format:
   `https://raw.githubusercontent.com/Mai486/mai/main/icons/<file name>`
 
