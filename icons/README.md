@@ -25,6 +25,10 @@ For each new icon, add one entry to `icons` in the root `icons.json`:
 - `url` is the raw GitHub link of the file, always in this format:
   `https://raw.githubusercontent.com/Mai486/mai/main/icons/<file name>`
 
+- Entries in `icons.json` are sorted by the pinyin initial (first letter) of the character's name, A-Z
+  - Icons of the same character stay together, ordered by the scene word's pinyin
+  - New icons are inserted at their sorted position, not appended at the end
+
 ## Subscription URL
 
 Once icons are uploaded and `icons.json` is updated, import with:
